@@ -396,7 +396,7 @@ jobs:
           CORE_BIN="/tmp/mihomo-smart-amd64-compatible"
 
           RELEASE_TAG="Prerelease-Alpha"
-          RELEASE_API="https://api.github.com/repos/vernesong/mihomo/releases/tags/${RELEASE_TAG}"
+          RELEASE_API="https://api.github.com/repos/vernesong/mihomo-oix/releases/tags/${RELEASE_TAG}"
 
           mkdir -p "$CORE_DIR"
           mkdir -p "$PKG_CORE_DIR"
